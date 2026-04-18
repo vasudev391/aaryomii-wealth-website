@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aaryomii Wealth — Protect, Grow & Prosper. Holistic financial advisory including Insurance, Investments, Wealth Management & Legacy Planning." />
+  <title>Aaryomii Wealth | Protect. Grow. Prosper.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       INLINE SVG LOGO (matches actual brand logo)
+       Used in Navbar & Footer via template
+  ================================================ -->
+  <template id="logo-svg-tpl">
+    <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Outer circle — teal border -->
+      <circle cx="28" cy="28" r="26" stroke="#1B7A6B" stroke-width="2.5"/>
+      <!-- Upper half fill — very light sky blue -->
+      <path d="M2 28 A26 26 0 0 1 54 28 Z" fill="#B8D4E0" opacity="0.3"/>
+      <!-- Lower half fill — soft teal -->
+      <path d="M2 28 A26 26 0 0 0 54 28 Z" fill="#1B7A6B" opacity="0.15"/>
+      <!-- Inner triangle — red -->
+      <polygon points="28,13 41,37 15,37" fill="#C0272D" opacity="0.90"/>
+      <!-- Inner white triangle highlight -->
+      <polygon points="28,17 37,35 19,35" fill="white" opacity="0.18"/>
+      <!-- Bottom wave / water line -->
+      <path d="M10 38 Q19 34 28 38 Q37 42 46 38" stroke="#1B7A6B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    </svg>
+  </template>
+
+
+  <!-- =========== NAVBAR =========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-svg-wrap">
+          <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="28" cy="28" r="26" stroke="#1B7A6B" stroke-width="2.5"/>
+            <path d="M2 28 A26 26 0 0 1 54 28 Z" fill="#B8D4E0" opacity="0.35"/>
+            <path d="M2 28 A26 26 0 0 0 54 28 Z" fill="#1B7A6B" opacity="0.2"/>
+            <polygon points="28,13 41,37 15,37" fill="#C0272D" opacity="0.92"/>
+            <polygon points="28,17 37,35 19,35" fill="white" opacity="0.2"/>
+            <path d="M10 38 Q19 34 28 38 Q37 42 46 38" stroke="#1B7A6B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+          </svg>
+        </span>
+        <span class="logo-wordmark">
+          <span class="logo-wordmark-top">AARYOMII</span>
+          <span class="logo-wordmark-bottom">WEALTH</span>
+          <span class="logo-wordmark-tag">Protect, Grow &amp; Prosper</span>
+        </span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#services"     class="nav-link">Services</a></li>
+        <li><a href="#why-us"       class="nav-link">Why Us</a></li>
+        <li><a href="#testimonials" class="nav-link">Clients</a></li>
+        <li><a href="#faq"          class="nav-link">FAQ</a></li>
+        <li><a href="#contact"      class="nav-cta" id="nav-cta-btn">Get Started</a></li>
+      </ul>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- =========== HERO =========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="hero_teal.png" alt="" class="hero-bg-img" aria-hidden="true" />
+    </div>
+
+    <!-- Decorative ring echoing logo -->
+    <div class="hero-deco" aria-hidden="true">
+      <div class="hero-deco-ring">
+        <div class="hero-deco-inner">
+          <svg width="100" height="100" viewBox="0 0 56 56" fill="none" opacity="0.25">
+            <circle cx="28" cy="28" r="26" stroke="#1B7A6B" stroke-width="1.5"/>
+            <polygon points="28,13 41,37 15,37" fill="#C0272D" opacity="0.5"/>
+            <path d="M10 38 Q19 34 28 38 Q37 42 46 38" stroke="#1B7A6B" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Financial Advisory &amp; Planning</p>
+      <div class="hero-tagline">Protect, Grow &amp; Prosper</div>
+      <h1 class="hero-headline">
+        Wealth Beyond<br />
+        <em>Numbers.</em><br />
+        <span class="accent">Security</span> for Life.
+      </h1>
+      <p class="hero-sub">
+        At Aaryomii Wealth, we empower individuals, families, and businesses to take control of their financial future — with clarity, discipline, and a lasting legacy in mind.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact"  class="btn btn-primary"  id="hero-cta-primary">Begin Your Journey</a>
+        <a href="#services" class="btn btn-outline"   id="hero-cta-outline">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div><span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span></div>
+          <span class="stat-label">Families Served</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div><span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span></div>
+          <span class="stat-label">Years Expertise</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <div><span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span></div>
+          <span class="stat-label">Client Retention</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" id="scroll-indicator" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- =========== TRUST BAR =========== -->
+  <section class="trust-bar">
+    <div class="container trust-inner">
+      <p class="trust-label">Regulated &amp; Trusted</p>
+      <div class="trust-badges">
+        <span class="trust-badge"><span class="trust-icon">◈</span> SEBI Registered</span>
+        <span class="trust-badge"><span class="trust-icon">◈</span> IRDAI Authorized</span>
+        <span class="trust-badge"><span class="trust-icon">◈</span> AMFI Certified</span>
+        <span class="trust-badge"><span class="trust-icon">◈</span> ISO Compliant</span>
+        <span class="trust-badge"><span class="trust-icon">◈</span> 100% Transparent</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== ABOUT =========== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual" aria-hidden="true">
+        <div class="about-card-stack">
+          <div class="about-card about-card-1">
+            <div class="about-card-icon">⬡</div>
+            <div>
+              <strong>Long-Term Vision</strong>
+              <p>Strategies built for decades, not days</p>
+            </div>
+          </div>
+          <div class="about-card about-card-2">
+            <div class="about-card-icon">◎</div>
+            <div>
+              <strong>Ethical Practices</strong>
+              <p>Full transparency at every step</p>
+            </div>
+          </div>
+          <div class="about-card about-card-3">
+            <div class="about-card-icon">◇</div>
+            <div>
+              <strong>Holistic Solutions</strong>
+              <p>Every financial need, thoughtfully covered</p>
+            </div>
+          </div>
+          <div class="about-bar"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title">More Than Advice.<br /><em>A Partnership.</em></h2>
+        <p class="about-lead">
+          At Aaryomii Wealth, we believe that wealth is not just about numbers; it is about creating security, opportunities, and a lasting legacy.
+        </p>
+        <p class="about-body">
+          Our mission is to empower individuals, families, and businesses to take control of their financial future with confidence. We provide holistic financial solutions that combine expert advisory with a wide range of investment and protection products — ensuring every client has the clarity and tools to achieve their goals.
+        </p>
+        <p class="about-body">
+          We believe in long-term vision, ethical practices, and transparency. Our role is not just to advise but to <strong>partner</strong> with you — guiding you through every stage of life with discipline and clarity.
+        </p>
+        <div class="about-values">
+          <span class="value-pill">Transparency</span>
+          <span class="value-pill">Discipline</span>
+          <span class="value-pill">Legacy</span>
+          <span class="value-pill">Clarity</span>
+          <span class="value-pill">Growth</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== SERVICES =========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Offer</span>
+        <h2 class="section-title">Financial Services,<br /><em>Thoughtfully Crafted</em></h2>
+        <p class="section-sub">Comprehensive solutions built around your life goals — not just your portfolio.</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Insurance -->
+        <div class="service-card" id="service-insurance">
+          <div class="service-card-top">
+            <div class="service-icon-wrap">
+              <img src="insurance_icon.png" alt="Insurance" class="service-icon-img" />
+            </div>
+            <span class="service-tag">Protection</span>
+          </div>
+          <h3 class="service-title">Insurance Planning</h3>
+          <p class="service-desc">Life, health, and general insurance solutions that safeguard what matters most — your family, health, and assets. We help you choose exactly the right coverage.</p>
+          <ul class="service-features">
+            <li>Life &amp; Term Insurance</li>
+            <li>Health &amp; Critical Illness Cover</li>
+            <li>Asset &amp; Business Insurance</li>
+          </ul>
+          <a href="#contact" class="service-link" id="insurance-learn-more">Know More →</a>
+        </div>
+
+        <!-- Wealth Management (hero card) -->
+        <div class="service-card service-card--primary" id="service-wealth">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-card-top">
+            <div class="service-icon-wrap service-icon-wrap--inv">
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="20" r="17" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+                <path d="M12 28 L20 12 L28 28" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="14" y1="23" x2="26" y2="23" stroke="rgba(255,255,255,0.6)" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="service-tag service-tag--light">Advisory</span>
+          </div>
+          <h3 class="service-title">Wealth Management</h3>
+          <p class="service-desc">Tailored wealth strategies aligned with your lifestyle, risk appetite, and long-term vision. From accumulation to preservation — we manage your wealth as if it were our own.</p>
+          <ul class="service-features">
+            <li>Portfolio Construction</li>
+            <li>Goal-Based Planning</li>
+            <li>Tax-Efficient Strategies</li>
+          </ul>
+          <a href="#contact" class="service-link service-link--light" id="wealth-learn-more">Know More →</a>
+        </div>
+
+        <!-- Investment -->
+        <div class="service-card" id="service-investment">
+          <div class="service-card-top">
+            <div class="service-icon-wrap">
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="6" y="6" width="28" height="28" rx="2" stroke="#1B7A6B" stroke-width="1.5"/>
+                <path d="M12 26 L18 18 L24 22 L30 14" stroke="#C0272D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="30" cy="14" r="2" fill="#C0272D"/>
+              </svg>
+            </div>
+            <span class="service-tag">Growth</span>
+          </div>
+          <h3 class="service-title">Investment Planning</h3>
+          <p class="service-desc">Smart, disciplined strategies across mutual funds, equities, bonds, and alternatives — growing your wealth systematically over time.</p>
+          <ul class="service-features">
+            <li>Mutual Funds &amp; SIP</li>
+            <li>Equity &amp; Debt Advisory</li>
+            <li>Retirement Corpus Planning</li>
+          </ul>
+          <a href="#contact" class="service-link" id="investment-learn-more">Know More →</a>
+        </div>
+
+        <!-- Estate -->
+        <div class="service-card" id="service-estate">
+          <div class="service-card-top">
+            <div class="service-icon-wrap">
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <polygon points="20,6 34,34 6,34" stroke="#1B7A6B" stroke-width="1.5" fill="rgba(27,122,107,0.06)" stroke-linejoin="round"/>
+                <polygon points="20,14 28,30 12,30" stroke="#C0272D" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="service-tag">Legacy</span>
+          </div>
+          <h3 class="service-title">Estate &amp; Legacy Planning</h3>
+          <p class="service-desc">Structure wills, trusts, and succession plans that protect your family's future across generations — ensuring your wealth passes on as intended.</p>
+          <ul class="service-features">
+            <li>Will &amp; Estate Structuring</li>
+            <li>Family Trust Setup</li>
+            <li>Succession Planning</li>
+          </ul>
+          <a href="#contact" class="service-link" id="estate-learn-more">Know More →</a>
+        </div>
+
+        <!-- Tax -->
+        <div class="service-card" id="service-tax">
+          <div class="service-card-top">
+            <div class="service-icon-wrap">
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="20" r="14" stroke="#1B7A6B" stroke-width="1.5"/>
+                <text x="20" y="26" text-anchor="middle" font-size="14" fill="#C0272D" font-family="serif" font-weight="600">₹</text>
+              </svg>
+            </div>
+            <span class="service-tag">Savings</span>
+          </div>
+          <h3 class="service-title">Tax &amp; Retirement Planning</h3>
+          <p class="service-desc">Optimize your tax liability while building a robust retirement corpus. Plans that maximize your take-home returns legally and sustainably.</p>
+          <ul class="service-features">
+            <li>Income Tax Planning</li>
+            <li>NPS &amp; PPF Advisory</li>
+            <li>Retirement Income Structuring</li>
+          </ul>
+          <a href="#contact" class="service-link" id="tax-learn-more">Know More →</a>
+        </div>
+
+        <!-- CTA card -->
+        <div class="service-card service-card--cta" id="service-consult">
+          <div class="service-cta-inner">
+            <span class="service-cta-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="28" cy="28" r="26" stroke="#C0272D" stroke-width="2"/>
+                <polygon points="28,14 42,38 14,38" fill="#C0272D" opacity="0.85"/>
+                <path d="M12 40 Q20 36 28 40 Q36 44 44 40" stroke="#1B7A6B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <h3 class="service-cta-title">Not Sure Where to Start?</h3>
+            <p class="service-cta-text">Book a free 30-minute consultation and let us map out your financial future.</p>
+            <a href="#contact" class="btn btn-primary" id="service-free-consult">Free Consultation</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== WHY US =========== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Difference</span>
+        <h2 class="section-title">Why Choose<br /><em>Aaryomii Wealth</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item" id="why-holistic">
+          <div class="why-number">01</div>
+          <h3>Holistic Approach</h3>
+          <p>We look at your complete financial picture — income, taxes, protection, growth, and legacy — not just one piece at a time.</p>
+        </div>
+        <div class="why-item" id="why-independent">
+          <div class="why-number">02</div>
+          <h3>Independent &amp; Unbiased</h3>
+          <p>Not tied to any single product or insurer. Our recommendations are driven by what's best for you — period.</p>
+        </div>
+        <div class="why-item" id="why-transparent">
+          <div class="why-number">03</div>
+          <h3>Full Transparency</h3>
+          <p>No hidden fees, no jargon, no surprises. Every charge, every strategy, every recommendation is explained clearly.</p>
+        </div>
+        <div class="why-item" id="why-longterm">
+          <div class="why-number">04</div>
+          <h3>Long-Term Partnership</h3>
+          <p>We grow with you. As your life evolves, so does your financial plan — reviewed and refined at every major milestone.</p>
+        </div>
+        <div class="why-item" id="why-expert">
+          <div class="why-number">05</div>
+          <h3>Expert Credentials</h3>
+          <p>SEBI-registered advisors with AMFI and IRDAI certifications — rigorous expertise in every client engagement.</p>
+        </div>
+        <div class="why-item" id="why-digital">
+          <div class="why-number">06</div>
+          <h3>Digital-First Convenience</h3>
+          <p>Access your portfolio, reports, and advisors anytime through our secure platform — wealth management on your schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== PROCESS =========== -->
+  <section class="process section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">How It Works</span>
+        <h2 class="section-title">Your Journey to<br /><em>Financial Clarity</em></h2>
+        <p class="section-sub">A simple, transparent 4-step process designed to get you from confusion to confidence.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" id="step-1">
+          <div class="step-number">01</div>
+          <h3 class="step-title">Discovery Call</h3>
+          <p class="step-desc">A complimentary 30-minute call to understand your current financial situation, goals, and concerns.</p>
+        </div>
+        <div class="process-step" id="step-2">
+          <div class="step-number">02</div>
+          <h3 class="step-title">Financial Blueprint</h3>
+          <p class="step-desc">We create a comprehensive financial plan tailored to your goals, timelines, and risk appetite.</p>
+        </div>
+        <div class="process-step" id="step-3">
+          <div class="step-number">03</div>
+          <h3 class="step-title">Implementation</h3>
+          <p class="step-desc">We execute the plan with precision — setting up insurance, investments, and tax-saving structures.</p>
+        </div>
+        <div class="process-step" id="step-4">
+          <div class="step-number">04</div>
+          <h3 class="step-title">Ongoing Review</h3>
+          <p class="step-desc">Quarterly check-ins and annual deep-dives ensure your plan stays aligned with your evolving life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== TESTIMONIALS =========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Client Stories</span>
+        <h2 class="section-title">Trusted by Families<br /><em>Across India</em></h2>
+      </div>
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card" id="testimonial-1">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Aaryomii Wealth didn't just give us a financial plan — they gave us peace of mind. The transparency and depth of their advice is unlike anything we'd experienced before.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#1B7A6B;">R</div>
+            <div>
+              <strong>Rajesh Mehta</strong>
+              <span>Senior Manager, Mumbai</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-2">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">I was overwhelmed by insurance options until Aaryomii simplified everything. They found the exact coverage I needed, saving me money while improving my family's protection.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#3D1A1A;">P</div>
+            <div>
+              <strong>Priya Nair</strong>
+              <span>Business Owner, Bangalore</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-3">
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">Planning for retirement felt impossible until Aaryomii created a clear, achievable roadmap. Ten years from my goal, I'm already ahead of schedule — and sleeping better.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background:#C0272D;">A</div>
+            <div>
+              <strong>Arjun Sharma</strong>
+              <span>IT Professional, Pune</span>
+            </div>
+            <div class="testimonial-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous">←</button>
+        <div class="testimonial-dots">
+          <button class="dot active" id="dot-0" aria-label="1"></button>
+          <button class="dot" id="dot-1" aria-label="2"></button>
+          <button class="dot" id="dot-2" aria-label="3"></button>
+        </div>
+        <button class="testimonial-btn" id="testimonial-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== FAQ =========== -->
+  <section class="faq section" id="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Common Questions</span>
+        <h2 class="section-title">Frequently Asked<br /><em>Questions</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" id="faq-1">
+          <button class="faq-question" aria-expanded="false">Who is Aaryomii Wealth best suited for?</button>
+          <div class="faq-answer">
+            <p>We serve individuals, families, and business owners at any stage of life — from young professionals starting their financial journey to HNIs looking for sophisticated wealth preservation strategies. Our approach adapts to your needs.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-2">
+          <button class="faq-question" aria-expanded="false">How do you charge for your services?</button>
+          <div class="faq-answer">
+            <p>We operate on a transparent, fee-based model. For investment advisory, we charge a percentage of AUM, clearly disclosed upfront. For insurance, we earn IRDAI-prescribed commissions, fully disclosed. Zero hidden fees — ever.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-3">
+          <button class="faq-question" aria-expanded="false">Can I consult you if I already have insurance and investments?</button>
+          <div class="faq-answer">
+            <p>Absolutely. Many clients come to us for a second opinion or a portfolio review. We conduct an unbiased analysis of your existing holdings and insurance coverage, identifying gaps and optimization opportunities.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-4">
+          <button class="faq-question" aria-expanded="false">What is the minimum investment to get started?</button>
+          <div class="faq-answer">
+            <p>There is no fixed minimum. Our goal-based approach means we design solutions that fit your current financial capacity — whether you're starting with a SIP of ₹5,000/month or managing a corpus of several crores.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-5">
+          <button class="faq-question" aria-expanded="false">How often will you review my financial plan?</button>
+          <div class="faq-answer">
+            <p>All plans are reviewed quarterly through our digital platform, with a comprehensive annual review. We also proactively reach out when significant market events or life changes may affect your plan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== CTA BANNER =========== -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2 class="cta-title">Ready to Build Your<br /><em>Financial Legacy?</em></h2>
+        <p>Take the first step today — no obligation, no jargon. Just honest, expert guidance.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#contact"       class="btn btn-white"        id="cta-banner-btn">Schedule Free Consultation</a>
+        <a href="tel:+919999999999" class="btn btn-ghost-white" id="cta-banner-call">Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== CONTACT =========== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-title">Let's Start Your<br /><em>Financial Journey</em></h2>
+        <p class="contact-lead">Reach out for a free 30-minute discovery call. No commitment, no jargon — just clarity about your financial future.</p>
+        <div class="contact-details">
+          <div class="contact-detail" id="contact-email">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <div>
+              <strong>Email Us</strong>
+              <a href="mailto:hello@aaryomiiwealth.com">hello@aaryomiiwealth.com</a>
+            </div>
+          </div>
+          <div class="contact-detail" id="contact-phone">
+            <span class="contact-icon" aria-hidden="true">☎</span>
+            <div>
+              <strong>Call Us</strong>
+              <a href="tel:+919999999999">+91 99999 99999</a>
+            </div>
+          </div>
+          <div class="contact-detail" id="contact-location">
+            <span class="contact-icon" aria-hidden="true">◎</span>
+            <div>
+              <strong>Serving Pan-India</strong>
+              <span>Virtual &amp; In-Person Consultations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-phone">Phone Number</label>
+              <input type="tel" id="cf-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Email Address</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="cf-service">Service of Interest</label>
+            <select id="cf-service" name="service">
+              <option value="">Select a Service</option>
+              <option value="insurance">Insurance Planning</option>
+              <option value="wealth">Wealth Management</option>
+              <option value="investment">Investment Planning</option>
+              <option value="estate">Estate &amp; Legacy Planning</option>
+              <option value="tax">Tax &amp; Retirement Planning</option>
+              <option value="other">General Consultation</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Tell Us About Your Goals</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Briefly describe your financial goals or questions..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn--full" id="form-submit-btn">Send My Request</button>
+          <p class="form-disclaimer">🔒 Your information is 100% confidential and never shared.</p>
+        </form>
+        <div class="form-success" id="form-success" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h3>Request Received!</h3>
+          <p>Thank you for reaching out. Our advisor will contact you within 24 business hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-svg-wrap">
+            <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="28" cy="28" r="26" stroke="#1B7A6B" stroke-width="2.5"/>
+              <path d="M2 28 A26 26 0 0 1 54 28 Z" fill="#B8D4E0" opacity="0.35"/>
+              <path d="M2 28 A26 26 0 0 0 54 28 Z" fill="#1B7A6B" opacity="0.25"/>
+              <polygon points="28,13 41,37 15,37" fill="#C0272D" opacity="0.9"/>
+              <polygon points="28,17 37,35 19,35" fill="white" opacity="0.15"/>
+              <path d="M10 38 Q19 34 28 38 Q37 42 46 38" stroke="#1B7A6B" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+            </svg>
+          </span>
+          <span class="logo-wordmark">
+            <span class="logo-wordmark-top">AARYOMII</span>
+            <span class="logo-wordmark-bottom">WEALTH</span>
+            <span class="logo-wordmark-tag">Protect, Grow &amp; Prosper</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Creating security, opportunities,<br />and lasting legacies — one family at a time.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" id="footer-linkedin"  aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" id="footer-twitter"   aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" id="footer-instagram" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why-us">Why Aaryomii</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Insurance Planning</a></li>
+          <li><a href="#services">Wealth Management</a></li>
+          <li><a href="#services">Investment Planning</a></li>
+          <li><a href="#services">Estate Planning</a></li>
+          <li><a href="#services">Tax Planning</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">SEBI Registration</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Aaryomii Wealth. All rights reserved. | SEBI Registered Investment Advisor | IRDAI Authorized</p>
+      <p class="footer-disclaimer">Investments are subject to market risks. Please read all scheme-related documents carefully before investing.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
